@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bellemont´s Day</title>
+
+    <style>
+        body{
+            background-color:rgb(171, 97, 239)
+
+        }
+        .painel{
+            margin: auto;
+            background-color:aliceblue;
+            width: 500px;
+            height: 500px;
+            border-radius: 20px;
+            text-align: center;
+            padding-top: 50px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+            #sim{
+                height: 40px;
+                width: 60px;
+                background-color: rgb(171, 97, 239);
+                border: 2px solid white;
+                border-radius: 10px;
+                color:white;
+                margin-left: -60px;
+            }
+            #não{
+                position: absolute;
+                height: 40px;
+                width: 60px;
+                background-color: rgb(171, 97, 239);
+                border: 2px solid white; 
+                border-radius: 10px;
+                color:white;
+                margin-left: 10px;
+            }
+        
+    </style>
+
+</head>
+<body>
+
+    <div class="painel">
+        <h1> Bellemont´s Day</h1>
+
+         <img src="https://i.pinimg.com/originals/3b/f2/60/3bf260dda65cdfcddd825a3c59ef7b31.gif" alt="">
+
+        <h2>Quer namorar comigo?</h5>
+        
+
+        <a href="https://t.me/+c0qpoKsuN0c3NWQx" ><><button id="sim"> Sim! </button></a>
+
+
+        <button onmouseover="fuja()" id="não"> Não!</button>
+
+    </div>
+
+    <script>
+        function fuja(){
+            var botaoNao = document.getElementById ("não")
+
+            var larguraJanela = window.innerWidth;
+            var alturaJanela = window.innerHeight; 
+            
+            var maxX = larguraJanela - botaoNao.offsetWidth;
+            var maxY = alturaJanela - botaoNao.offsetHeight;
+
+            var aleatorioX = Math.floor(Math.random() * maxX);
+            var aleatorioY = Math.floor(Math.random() * maxY);
+
+            botaoNao.style.left = aleatorioX + "px";
+            botaoNao.style.top = aleatorioY + "px";
+        }
+
+    </script>
+
+
+</body>
+</html>
